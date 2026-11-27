@@ -19,5 +19,10 @@ func main() {
 	slices.Sort(s)
 	fmt.Println(s)
 	fmt.Println(s1)
-
+	fmt.Println(s1[0])
+	for i := range len(s1) {
+		fmt.Println(s[i]);
+		s1[i] = s1[i] + 1
+	}
+	fmt.Println("After ",s1)
 }
