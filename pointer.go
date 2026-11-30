@@ -4,6 +4,11 @@ import (
 	"fmt"
 )
 
+/*
+ *: it points the memory address of the variable
+ &: it gives the memory address of the variable
+*/
+
 func callByValue(value int){
 	value = 10
 }
